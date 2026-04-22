@@ -1,0 +1,28 @@
+# Medical Engineering Project: BMI Calculator
+print("--- Medical Health Tracker ---")
+
+# Step 1: Collect User Data
+# We use float() so the user can enter decimals (like 1.75 meters)
+weight = float(input("Enter your weight in kg: "))
+height = float(input("Enter your height in meters (e.g., 1.65): "))
+
+# Step 2: Perform the Calculation
+bmi = weight / (height ** 2)
+
+# Step 3: Round the result for a cleaner output
+bmi_rounded = round(bmi, 2)
+
+print(f"\nYour calculated BMI is: {bmi_rounded}")
+
+# Step 4: Logic Gate (Categorizing the Result)
+if bmi < 18.5:
+    category = "Underweight"
+elif 18.5 <= bmi <= 24.9:
+    category = "Normal weight"
+elif 25 <= bmi <= 29.9:
+    category = "Overweight"
+else:
+    category = "Obesity"
+
+print(f"Medical Classification: {category}")
+print("------------------------------")
